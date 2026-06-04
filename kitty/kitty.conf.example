@@ -1,0 +1,14 @@
+# Optional Kitty config used for the preview.
+# Install Catppuccin for Kitty first, then adjust the include path if needed:
+# https://github.com/catppuccin/kitty
+
+include themes/mocha.conf
+
+font_family JetBrainsMono Nerd Font
+font_size 11
+
+background_opacity 0.9
+window_padding_width 10
+
+enable_audio_bell no
+confirm_os_window_close 0

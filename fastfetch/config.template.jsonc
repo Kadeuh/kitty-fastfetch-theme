@@ -1,0 +1,138 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-direct",
+    "source": "__INSTALL_DIR__/assets/logo.png",
+    "width": 35,
+    "height": 15,
+    "preserveAspectRatio": true,
+    "padding": {
+      "top": 2,
+      "left": 5,
+      "right": 5
+    }
+  },
+  "display": {
+    "separator": "",
+    "key": {
+      "width": 1,
+      "type": "string"
+    }
+  },
+  "modules": [
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 1",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 2",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 3",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 4",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 5",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 6",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 7",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 8",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 9",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 10",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 11",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 12",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 13",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 14",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 15",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 16",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 17",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 18",
+      "format": "{result}"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "text": "__INSTALL_DIR__/dashboard.zsh 19",
+      "format": "{result}"
+    }
+  ]
+}
